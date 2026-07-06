@@ -1,0 +1,50 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 3,
+            "passed": 0,
+            "failed": 3,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1783328897.1350672,
+            "stop": 1783328897.148817
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_total_requests",
+                "status": "failed",
+                "duration": 0.00038337600000204475,
+                "start": 1783328897.1411428,
+                "stop": 1783328897.146284,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "@pytest.fixture\n    def report_data():\n        \"\"\"Loads the report data, failing if the file doesn't exist.\"\"\"\n>       assert Path(\"/app/report.json\").exists(), \"report.json was not created\"\nE       AssertionError: report.json was not created\nE       assert False\nE        +  where False = exists()\nE        +    where exists = PosixPath('/app/report.json').exists\nE        +      where PosixPath('/app/report.json') = Path('/app/report.json')\n\n/tests/test_outputs.py:9: AssertionError"
+            },
+            {
+                "name": "test_outputs.py::test_unique_ips",
+                "status": "failed",
+                "duration": 0.00031595799998740404,
+                "start": 1783328897.146388,
+                "stop": 1783328897.1474764,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "@pytest.fixture\n    def report_data():\n        \"\"\"Loads the report data, failing if the file doesn't exist.\"\"\"\n>       assert Path(\"/app/report.json\").exists(), \"report.json was not created\"\nE       AssertionError: report.json was not created\nE       assert False\nE        +  where False = exists()\nE        +    where exists = PosixPath('/app/report.json').exists\nE        +      where PosixPath('/app/report.json') = Path('/app/report.json')\n\n/tests/test_outputs.py:9: AssertionError"
+            },
+            {
+                "name": "test_outputs.py::test_top_path",
+                "status": "failed",
+                "duration": 0.00027558299998986513,
+                "start": 1783328897.1475708,
+                "stop": 1783328897.1486814,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "@pytest.fixture\n    def report_data():\n        \"\"\"Loads the report data, failing if the file doesn't exist.\"\"\"\n>       assert Path(\"/app/report.json\").exists(), \"report.json was not created\"\nE       AssertionError: report.json was not created\nE       assert False\nE        +  where False = exists()\nE        +    where exists = PosixPath('/app/report.json').exists\nE        +      where PosixPath('/app/report.json') = Path('/app/report.json')\n\n/tests/test_outputs.py:9: AssertionError"
+            }
+        ]
+    }
+}

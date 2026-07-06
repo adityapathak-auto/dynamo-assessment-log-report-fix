@@ -1,0 +1,53 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.15, pytest-8.4.1, pluggy-1.6.0
+rootdir: /tests
+plugins: json-ctrf-0.3.5
+collected 3 items
+
+../tests/test_outputs.py EEE                                             [100%]
+
+==================================== ERRORS ====================================
+____________________ ERROR at setup of test_total_requests _____________________
+
+    @pytest.fixture
+    def report_data():
+        """Loads the report data, failing if the file doesn't exist."""
+>       assert Path("/app/report.json").exists(), "report.json was not created"
+E       AssertionError: report.json was not created
+E       assert False
+E        +  where False = exists()
+E        +    where exists = PosixPath('/app/report.json').exists
+E        +      where PosixPath('/app/report.json') = Path('/app/report.json')
+
+/tests/test_outputs.py:9: AssertionError
+______________________ ERROR at setup of test_unique_ips _______________________
+
+    @pytest.fixture
+    def report_data():
+        """Loads the report data, failing if the file doesn't exist."""
+>       assert Path("/app/report.json").exists(), "report.json was not created"
+E       AssertionError: report.json was not created
+E       assert False
+E        +  where False = exists()
+E        +    where exists = PosixPath('/app/report.json').exists
+E        +      where PosixPath('/app/report.json') = Path('/app/report.json')
+
+/tests/test_outputs.py:9: AssertionError
+_______________________ ERROR at setup of test_top_path ________________________
+
+    @pytest.fixture
+    def report_data():
+        """Loads the report data, failing if the file doesn't exist."""
+>       assert Path("/app/report.json").exists(), "report.json was not created"
+E       AssertionError: report.json was not created
+E       assert False
+E        +  where False = exists()
+E        +    where exists = PosixPath('/app/report.json').exists
+E        +      where PosixPath('/app/report.json') = Path('/app/report.json')
+
+/tests/test_outputs.py:9: AssertionError
+=========================== short test summary info ============================
+ERROR ../tests/test_outputs.py::test_total_requests - AssertionError: report....
+ERROR ../tests/test_outputs.py::test_unique_ips - AssertionError: report.json...
+ERROR ../tests/test_outputs.py::test_top_path - AssertionError: report.json w...
+============================== 3 errors in 0.01s ===============================

@@ -1,0 +1,50 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 3,
+            "passed": 2,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1783328940.441155,
+            "stop": 1783328940.4552002
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_total_requests",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.00060808200001361,
+                "start": 1783328940.4471807,
+                "stop": 1783328940.4537768,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "report_data = {'top_path': '/index.html', 'total_requests': 999, 'unique_ips': 3}\n\n    def test_total_requests(report_data):\n        \"\"\"Verifies the total_requests criterion.\"\"\"\n>       assert report_data.get(\"total_requests\") == 6, \"total_requests is incorrect\"\nE       AssertionError: total_requests is incorrect\nE       assert 999 == 6\nE        +  where 999 = <built-in method get of dict object at 0xffff81132180>('total_requests')\nE        +    where <built-in method get of dict object at 0xffff81132180> = {'top_path': '/index.html', 'total_requests': 999, 'unique_ips': 3}.get\n\n/tests/test_outputs.py:16: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            },
+            {
+                "name": "test_outputs.py::test_unique_ips",
+                "status": "passed",
+                "duration": 0.00041724900000872367,
+                "start": 1783328940.4538968,
+                "stop": 1783328940.4544287,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_top_path",
+                "status": "passed",
+                "duration": 0.0004031260000090242,
+                "start": 1783328940.4545336,
+                "stop": 1783328940.4550579,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            }
+        ]
+    }
+}

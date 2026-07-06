@@ -1,0 +1,23 @@
+Skipping image OS validation for hb__9421c8b23129531d9556536cf816bb19: docker inspect returned 1
+Collecting main service artifacts
+Failed to download artifact '/app/report.json' from service 'main' (best-effort)
+Traceback (most recent call last):
+  File "/Users/aditya/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/trial/artifact_handler.py", line 330, in _download_artifact
+    await source_env.service_download_file(
+    ...<3 lines>...
+    )
+  File "/Users/aditya/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker.py", line 1019, in service_download_file
+    await self.download_file(source_path, target_path)
+  File "/Users/aditya/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker.py", line 1004, in download_file
+    await self._platform.download_file(source_path, target_path)
+  File "/Users/aditya/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker_unix.py", line 186, in download_file
+    await self._env._run_docker_compose_command(
+    ...<2 lines>...
+    )
+  File "/Users/aditya/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker.py", line 625, in _run_docker_compose_command
+    raise RuntimeError(
+    ...<5 lines>...
+    )
+RuntimeError: Docker compose command failed for environment log-report. Command: docker compose --project-name log-report__cf8facb__env --project-directory /Users/aditya/Downloads/log-report/environment -f /private/var/folders/sj/9m_k9q0n23jcvsy9y9w9_ckw0000gq/T/tmp75u5m46e/log-report__cf8FAcB__env-docker-compose-resources.json -f /Users/aditya/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f /private/var/folders/sj/9m_k9q0n23jcvsy9y9w9_ckw0000gq/T/tmp4zt_f7v8/docker-compose-mounts.json cp main:/app/report.json jobs/2026-07-06__14-38-13/log-report__cf8FAcB/artifacts/app/report.json. Return code: 1. Stdout:  log-report__cf8facb__env-main-1 copy log-report__cf8facb__env-main-1:/app/report.json to jobs/2026-07-06__14-38-13/log-report__cf8FAcB/artifacts/app/report.json Copying
+Error response from daemon: Could not find the file /app/report.json in container 5f620e3fc6fe8f6cc4567838e33c787ddedc4da0ebdebf9ca8fe8743dee63e38
+. Stderr: None. 
